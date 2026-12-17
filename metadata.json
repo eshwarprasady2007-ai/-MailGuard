@@ -1,0 +1,6 @@
+{
+  "name": "MailGuard — Email Spam & Phishing Detector",
+  "description": "Hybrid email spam, phishing, and header forensics workbench combining statistical Naive Bayes scoring with semantic threat analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
